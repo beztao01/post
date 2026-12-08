@@ -18,7 +18,8 @@ Pasos para agregar un video
        
 4. Agrupa video y audio (opcional): Selecciona ambos clips y haz clic derecho en Grupos > Agrupar clips (Cmd + G / Ctrl + G) para moverlos juntos sin perder la sincronía. 
 
-Consejos útiles
+## Consejos útiles
+
 • Un video por sesión: Cada sesión multipista admite un solo clip de video a la vez.
       
 • Solo ver el audio: Si no necesitas ver el video, abre el archivo directamente con Archivo > Abrir para extraer y editar solo su pista de audio.
